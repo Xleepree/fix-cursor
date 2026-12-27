@@ -150,6 +150,7 @@ fn unenforce_list() {
 }
 
 #[derive(Parser)]
+#[command(about = "CLI that makes Flatpaks XWayland")]
 #[command(version, about, long_about = None)]
 #[command(propagate_version = true)]
 struct Cli {
@@ -159,10 +160,19 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Commands {
+    /// Add an application to the list
     Add { application: String },
+
+    /// Remove an application from the list
     Remove { application: String },
+
+    /// Enforce the list
     Enforce {},
+
+    /// Unenforce the list
     Unenforce {},
+
+    /// Print the list
     List {}
 }
 
