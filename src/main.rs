@@ -1,6 +1,6 @@
 /*
     fix-cursor: CLI that makes Flatpak XWayland
-    Copyright (C) 2026 Xleepree
+    Copyright (C) 2027 Xleepree
     xleepree@proton.me
 
     This program is free software: you can redistribute it and/or modify
